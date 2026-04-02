@@ -1,0 +1,7 @@
+\beamer@sectionintoc {1}{原文解读}{3}{0}{1}
+\beamer@subsectionintoc {1}{1}{第七十七章}{4}{0}{1}
+\beamer@subsectionintoc {1}{2}{第七十八章}{8}{0}{1}
+\beamer@subsectionintoc {1}{3}{第七十九章}{12}{0}{1}
+\beamer@subsectionintoc {1}{4}{第八十章}{16}{0}{1}
+\beamer@subsectionintoc {1}{5}{第八十一章}{20}{0}{1}
+\beamer@sectionintoc {2}{自由讨论}{24}{0}{2}
